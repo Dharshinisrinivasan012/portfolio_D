@@ -1,0 +1,310 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, black,gray);
+    color: white;
+    text-align: center;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(248, 246, 246, 0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transition: background 0.3s ease-in-out;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+    padding: 10px 15px;
+}
+.navbar a:hover {
+    color:black;
+}
+.navbar li:last-child {
+    margin-left: auto;
+}
+main, .content-section {
+    padding-top: 100px; /* Adjusted for fixed navbar */
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    padding-top: 80px;
+}
+.hero-content {
+    text-align: left;
+    max-width: 25%;
+    position: relative;
+    left: -200px;
+}
+.hero-content h1 {
+    font-size: 3rem;
+}
+.hero-content span {
+    color: wheat;
+}
+.hero-content p {
+    font-size: 1.8rem;
+    opacity: 0.8;
+}
+.hero-image img {
+    width:400px;
+    border-radius: 20%;
+    box-shadow: 0 0 20px (245, 236, 237, 0.5);
+}
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 10px;
+    background: #ff4b5c;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+.btn:hover {
+    transform: scale(1.1);
+}
+.skills {
+    text-align: center;
+    padding: 80px 20px;
+}
+.skills-container {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.skill {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.skill:hover {
+    transform: scale(1);
+}
+.skill img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 2px 2px 10px green (255, 255, 255, 0.3);
+}
+.progress {
+    width: 100%;
+    background:gray;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress-bar {
+    height: 20px;
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 20px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-image: url(img4.png);
+    color: black (252, 246, 246);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black (250, 248, 248, 0.8);
+    padding: 15px 40px;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+.navbar ul li {
+    margin: 0 15px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover, 
+.navbar ul li a.active {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    border-radius: 5px;
+}
+.contact-container, .login-container {
+    width: 40%;
+    margin: 50px auto;
+    padding: 30px;
+    background:white (252, 241, 241, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 4px 10px white (0, 0, 0, 0.3);
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+.contact-container h2, 
+.login-container h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background:black (255, 255, 255, 0.2);
+    color: black;
+    outline: none;
+    transition: 0.3s;
+}
+input::placeholder, textarea::placeholder {
+    color: black (255, 255, 255, 0.7);
+}
+input:focus, textarea:focus {
+    background:black (255, 255, 255, 0.3);
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background: linear-gradient(to right, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 768px) {
+    .contact-container, .login-container {
+        width: 90%;
+    }
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color:black;
+    padding: 15px 0;
+    z-index: 1000;
+}
+.about-container {
+    width: 100%;
+    margin-top: 120px auto; /* Pushes content down */
+    padding-top: 100px;
+    background: white (255, 255, 255, 0.1);
+    border-radius: 40px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    text-align:center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    min-height: 100vh;
+    flex-direction: column;
+    position: relative;
+}
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 20px;
+}
+.about-text {
+    font-size: 24px;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    line-height: 1.6;
+    top: 50px;
+}
+.cv-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+}
+.cv-button:hover {
+    background: linear-gradient(90deg, #ff4b2b, #ff416c);
+}
+.profile-img {
+    width: 250px;  /* Increased width */
+    height: 250px; /* Increased height to make it proportional */
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    object-fit: cover;  /* Ensures the image fills the shape */
+    border: 5px solid white; /* Increased border for a better look */
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+

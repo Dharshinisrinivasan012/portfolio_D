@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">My Portfolio</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-container">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age" required>
+
+            <label for="qualification">Qualification:</label>
+            <input type="text" id="qualification" placeholder="Enter your qualification" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" rows="3" placeholder="Enter your address" required></textarea>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" rows="4" placeholder="Enter your message" required></textarea>
+
+            <button type="button" onclick="sendContact()">Send</button>
+        </form>
+    </div>
+
+    <script>
+        function sendContact() {
+            let name = document.getElementById("name").value;
+            let age = document.getElementById("age").value;
+            let qualification = document.getElementById("qualification").value;
+            let address = document.getElementById("address").value;
+            let email = document.getElementById("email").value;
+            let message = document.getElementById("message").value;
+
+            if (!name || !age || !qualification || !address || !email || !message) {
+                alert("Please fill in all the details!");
+                return;
+            }
+
+            let whatsappMsg = `Hello, my name is ${name}. I am ${age} years old, qualified as ${qualification}. Address: ${address}. Email: ${email}. Message: ${message}`;
+            let whatsappURL = `https://wa.me/YOUR_PHONE_NUMBER?text=${encodeURIComponent(whatsappMsg)}`;
+
+            let mailtoLink = `mailto:YOUR_EMAIL@gmail.com?subject=Contact Form&body=${encodeURIComponent(whatsappMsg)}`;
+
+            let sendOption = confirm("Click OK to send via WhatsApp or Cancel to send via Email.");
+            if (sendOption) {
+                window.open(whatsappURL, "_blank");
+            } else {
+                window.location.href = mailtoLink;
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+
